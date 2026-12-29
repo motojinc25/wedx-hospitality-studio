@@ -1,0 +1,14 @@
+WeDX Hospitality Studio logo
+
+The logo files in this folder (the SVG masters logo.svg, logo-small.svg and logo-mono.svg, the candidates, and every
+file generated from them by python/scripts/build_icons.py, including the window icon
+python/wedx_hospitality_studio/assets/app_settings/icon.png) are original to this project: two hotel towers on a base
+line whose windows read as the bars of a daily chart, with one lit window for today.
+
+They are NOT licensed under the PolyForm Noncommercial License of the software (../../python/LICENSE). All rights are
+reserved by Motojin Investment, Inc. dba WeDX Digital Twins Solutions; the terms under which others may use the logo
+are decided before publication. No right in "WeDX", "WeDX Hospitality Studio" or the logo as a name or mark is granted.
+
+The outlined names (logo-wordmark.svg, logo-wordmark-dark.svg) are drawn from Noto Sans JP (SIL Open Font License 1.1,
+see ../../python/wedx_hospitality_studio/assets/fonts/NotoSansJP-LICENSE-OFL.txt). Artwork made with a font is not
+covered by the font's license.
