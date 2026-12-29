@@ -4,7 +4,7 @@
   "version": "0.9.0",
   "repository": "motojinc25/wedx-hospitality-studio",
   "source": {
-    "commit": "b79b19d9f8ddaf7d7457334805f782f5b54e44d6",
+    "commit": "c8d449818954eb328bec4cf16eeab9031480e5e9",
     "clean": true
   },
   "files": {
@@ -15,8 +15,8 @@
     "LICENSE": "c3efa107f1c65c9bb7899c366ad3464f29eac99a1d558d883fbdbff3984c968a",
     "LICENSE-COMMERCIAL.md": "0d9241ba5250b3669e7d76e1246a7a983411a539a04350189858f8efddf23460",
     "NOTICE.md": "1f58708deb31154d5a654ecd21b9a24df6a991a21f99a44aa17ad7cd40a20e06",
-    "README.ja.md": "411ee645783fb6aa0fe55c7e26132a6a27c0a734b3c80ec3c0b779384fce3c97",
-    "README.md": "82f3f9d907e80f7f78a7d00eb62d7e62eff79e10d2f10092a52a468a8641b75d",
+    "README.ja.md": "a42ae99af6c95bc6d92f9fa3d8cbf81573e52e27314a28d808a913b29776ce6f",
+    "README.md": "3a90c33b121944ab3be02eedb74465da6f8738de27c68574ce74fb5c6ab7fda8",
     "SECURITY.md": "44a38faa58f62541278b4085ca640bfc506c9bbfc0cc5afbc5c97662160dd650",
     "TERMS.txt": "3788003b186632f2791b3b28371961f269ecc045df9590f2781fcdfd1905d91b",
     "THIRD_PARTY_NOTICES.md": "d019924bf449357d06e276c380f84ec6abe2882c2bd4baa085d43dfb8aa32584",

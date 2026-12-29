@@ -8,7 +8,7 @@
   <a href="https://github.com/motojinc25/wedx-hospitality-studio/releases/latest"><b>Download for Windows</b></a> &middot;
   <a href="README.ja.md">日本語</a> &middot;
   <a href="#license">License</a> &middot;
-  <a href="https://wedx.cc">WeDX</a>
+  <a href="https://wedx.cc/solutions/hospitality-studio/">Product page</a>
 </p>
 
 WeDX Hospitality Studio turns the sales CSV files that each hotel's property management system (PMS) exports every

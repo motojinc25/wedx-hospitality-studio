@@ -8,7 +8,7 @@
   <a href="https://github.com/motojinc25/wedx-hospitality-studio/releases/latest"><b>Windows 版のダウンロード</b></a> &middot;
   <a href="README.md">English</a> &middot;
   <a href="#ライセンス">ライセンス</a> &middot;
-  <a href="https://motojin.com">motojin.com</a>
+  <a href="https://motojin.com/solutions/hospitality-studio/">製品ページ</a>
 </p>
 
 WeDX Hospitality Studio は、各ホテルの PMS（宿泊管理システム）が毎朝書き出す売上 CSV から、**一つの日次売上レポート**を
